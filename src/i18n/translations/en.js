@@ -42,7 +42,7 @@ export default {
     title: "Where to find us",
     address: "Centro Comercial Puerto Calero Plaza Calle tanausu 24, Lanzarote",
     hours: "Opening Hours:",
-    schedule: "Mon–Tue & Thu–Sun: 10:30 – 19:00 • Closed Wed",
+    schedule: "Mon Thu–Sun: 10:30 – 19:00 • Closed Tue and Wed",
   },
   buttons: {
     book: "Book now!"
