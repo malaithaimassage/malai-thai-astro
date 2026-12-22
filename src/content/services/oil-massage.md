@@ -27,7 +27,7 @@ prices:
   - duration: "60 min"
     price: 80
   - duration: "90 min"
-    price: 110
+    price: 115
   - duration: "120 min"
     price: 155
 ---
